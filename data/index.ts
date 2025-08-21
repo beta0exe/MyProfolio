@@ -180,14 +180,14 @@ export const workExperience = [
   {
     id: 2,
     title: "backend Engineer Intern",
-    desc: "Designed and developed backends for Website",
+    desc: "Designed and developed backends for few Website with django",
     className: "md:col-span-2", // change to md:col-span-2
     thumbnail: "/exp2.svg",
   },
   {
     id: 3,
     title: "Freelance App Dev Project",
-    desc: "Designed and deployed an ecommerce App",
+    desc: "Designed and deployed backend and frontend of an ecommerce App",
     className: "md:col-span-2", // change to md:col-span-2
     thumbnail: "/exp3.svg",
   },
